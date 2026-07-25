@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a1a" />
+
+  <!-- ===== SEO META ===== -->
+  <title>NextWeb Studio — Premium Websites That Grow Your Business</title>
+  <meta name="description" content="NextWeb Studio builds premium, high-converting websites for Doctors, Gyms, Salons, Restaurants, Hotels, Schools, Lawyers & every business. Book a free demo today." />
+  <meta name="keywords" content="web design agency, business website, appointment booking website, restaurant website, doctor website, gym website, salon booking, real estate website" />
+  <meta name="author" content="NextWeb Studio" />
+  <link rel="canonical" href="https://nextwebstudio.example.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NextWeb Studio — Premium Websites That Grow Your Business" />
+  <meta property="og:description" content="Premium custom websites for any business. Apple-inspired luxury design." />
+  <meta property="og:image" content="assets/hero-bg.jpg" />
+
+  <!-- Structured Data / Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "NextWeb Studio",
+    "description": "Premium Websites That Grow Your Business",
+    "priceRange": "₹₹₹",
+    "areaServed": "Worldwide"
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader" class="loader">
+    <div class="loader-logo">
+      <span class="loader-mark">N</span>
+      <div class="loader-bar"><span></span></div>
+      <p>NextWeb Studio</p>
+    </div>
+  </div>
+
+  <!-- ========== SCROLL PROGRESS ========== -->
+  <div id="scroll-progress"></div>
+
+  <!-- ========== CURSOR GLOW ========== -->
+  <div id="cursor-glow"></div>
+
+  <!-- ========== ANIMATED BACKGROUND ========== -->
+  <div class="bg-animation" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark">N</span>
+        <span class="brand-name">NextWeb<span>Studio</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#industries">Industries</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#dashboards">Dashboards</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="tt-icon">🌙</span>
+        </button>
+        <a href="#contact" class="btn btn-primary ripple">Book Free Demo</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge reveal">✦ Trusted by 250+ Businesses</div>
+        <h1 class="hero-title reveal">
+          Premium Websites <br />
+          That <span class="gradient-text">Grow Your Business</span>
+        </h1>
+        <p class="hero-sub reveal">
+          We design luxury, high-converting websites for doctors, gyms, salons,
+          restaurants, hotels, schools & every local business. Built to impress
+          your customers and win you more clients.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#contact" class="btn btn-primary ripple">Book Free Demo</a>
+          <a href="#pricing" class="btn btn-ghost ripple">Get Quote</a>
+          <a href="https://wa.me/919999999999" class="btn btn-whatsapp ripple" target="_blank" rel="noopener">
+            <span>💬</span> WhatsApp Us
+          </a>
+        </div>
+
+        <!-- Animated stats -->
+        <div class="hero-stats reveal">
+          <div class="stat"><h3 class="counter" data-target="250">0</h3><p>Projects Delivered</p></div>
+          <div class="stat"><h3 class="counter" data-target="21">0</h3><p>Industries Served</p></div>
+          <div class="stat"><h3 class="counter" data-target="99">0</h3><p>% Client Satisfaction</p></div>
+          <div class="stat"><h3 class="counter" data-target="48">0</h3><p>Hr Fast Delivery</p></div>
+        </div>
+      </div>
+
+      <!-- Floating UI cards -->
+      <div class="hero-visual">
+        <div class="glass-card float-card fc-1">
+          <div class="fc-dot g"></div><div class="fc-dot y"></div><div class="fc-dot r"></div>
+          <div class="fc-line w-80"></div><div class="fc-line w-60"></div><div class="fc-line w-40"></div>
+        </div>
+        <div class="glass-card float-card fc-2">
+          <p class="fc-title">📈 Revenue</p>
+          <div class="mini-chart">
+            <span style="height:40%"></span><span style="height:70%"></span>
+            <span style="height:55%"></span><span style="height:90%"></span>
+            <span style="height:75%"></span>
+          </div>
+        </div>
+        <div class="glass-card float-card fc-3">
+          <p class="fc-title">📅 New Booking</p>
+          <p class="fc-small">Dr. Appointment · 10:30 AM</p>
+          <div class="fc-badge">Confirmed ✓</div>
+        </div>
+        <div class="glass-card float-card fc-4">
+          <p class="fc-title">⭐ 4.9 Rating</p>
+          <p class="fc-small">Based on 1,200+ reviews</p>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">Scroll ↓</div>
+  </section>
+
+  <!-- ========== TRUST LOGOS MARQUEE ========== -->
+  <section class="marquee-wrap">
+    <div class="marquee">
+      <span>Doctors</span><span>Dentists</span><span>Hospitals</span><span>Salons</span>
+      <span>Gyms</span><span>Restaurants</span><span>Hotels</span><span>Schools</span>
+      <span>Lawyers</span><span>Architects</span><span>Jewellers</span><span>Real Estate</span>
+      <!-- duplicate for seamless loop -->
+      <span>Doctors</span><span>Dentists</span><span>Hospitals</span><span>Salons</span>
+      <span>Gyms</span><span>Restaurants</span><span>Hotels</span><span>Schools</span>
+      <span>Lawyers</span><span>Architects</span><span>Jewellers</span><span>Real Estate</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">About Us</span>
+        <h2>We Build Digital Experiences <span class="gradient-text">That Convert</span></h2>
+        <p>NextWeb Studio is a premium web design agency crafting websites that look like ₹5,00,000+ custom projects — for any business, any industry.</p>
+      </div>
+      <div class="about-grid">
+        <div class="glass-card about-card reveal"><span class="ac-ico">🎨</span><h3>Luxury Design</h3><p>Apple-inspired, glassmorphism, gradient-rich interfaces that make your brand look world-class.</p></div>
+        <div class="glass-card about-card reveal"><span class="ac-ico">⚡</span><h3>Fast & SEO Ready</h3><p>Lightning-fast load times and search-optimised code so customers find you first.</p></div>
+        <div class="glass-card about-card reveal"><span class="ac-ico">📱</span><h3>Mobile First</h3><p>Pixel-perfect on every device — phone, tablet, laptop & 4K displays.</p></div>
+        <div class="glass-card about-card reveal"><span class="ac-ico">🤝</span><h3>Lifetime Support</h3><p>Maintenance, updates & guidance whenever you need us. We grow with you.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Services</span>
+        <h2>Everything Your Business <span class="gradient-text">Needs Online</span></h2>
+        <p>From simple business websites to full booking systems and custom web apps.</p>
+      </div>
+      <div class="services-grid" id="servicesGrid">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INDUSTRIES ========== -->
+  <section class="section" id="industries">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Industries</span>
+        <h2>Built For <span class="gradient-text">Every Business</span></h2>
+        <p>Click any industry to preview a tailor-made demo concept.</p>
+      </div>
+      <div class="industries-grid" id="industriesGrid">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Portfolio</span>
+        <h2>Premium <span class="gradient-text">Demo Projects</span></h2>
+        <p>A glimpse of the quality we deliver across industries.</p>
+      </div>
+      <div class="portfolio-grid" id="portfolioGrid">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DASHBOARDS ========== -->
+  <section class="section" id="dashboards">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Dashboard Previews</span>
+        <h2>Powerful <span class="gradient-text">Admin Dashboards</span></h2>
+        <p>Beautiful management panels — visual demos of what we can build.</p>
+      </div>
+      <div class="dash-grid" id="dashGrid">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pricing</span>
+        <h2>Simple, <span class="gradient-text">Transparent Pricing</span></h2>
+        <p>Choose a plan that fits your business. All plans are fully customisable.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="glass-card price-card reveal">
+          <h3>Starter</h3><p class="price">₹9,999<span>/one-time</span></p>
+          <ul>
+            <li>✓ 5 Page Website</li><li>✓ Mobile Responsive</li>
+            <li>✓ Contact Form</li><li>✓ WhatsApp Button</li>
+            <li>✓ Basic SEO</li><li class="off">✗ Booking System</li>
+            <li class="off">✗ Admin Dashboard</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost ripple">Get Started</a>
+        </div>
+        <div class="glass-card price-card featured reveal">
+          <div class="pop-badge">Most Popular</div>
+          <h3>Professional</h3><p class="price">₹24,999<span>/one-time</span></p>
+          <ul>
+            <li>✓ Up to 12 Pages</li><li>✓ Booking / Appointment System</li>
+            <li>✓ Google Maps + Reviews</li><li>✓ Premium Animations</li>
+            <li>✓ Advanced SEO</li><li>✓ Blog Setup</li>
+            <li>✓ 3 Months Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary ripple">Get Started</a>
+        </div>
+        <div class="glass-card price-card reveal">
+          <h3>Enterprise</h3><p class="price">₹59,999<span>+</span></p>
+          <ul>
+            <li>✓ Unlimited Pages</li><li>✓ Custom Web App</li>
+            <li>✓ Full Admin Dashboard</li><li>✓ Payment Integration UI</li>
+            <li>✓ E-Commerce Ready</li><li>✓ Priority Support</li>
+            <li>✓ Lifetime Maintenance Plan</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost ripple">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Testimonials</span>
+        <h2>Loved By <span class="gradient-text">Business Owners</span></h2>
+        <p>Real results, real growth — here's what our clients say.</p>
+      </div>
+      <div class="testi-grid" id="testiGrid">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="section" id="faq">
+    <div class="container narrow">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions? <span class="gradient-text">Answered.</span></h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="glass-card newsletter reveal">
+        <div>
+          <h2>Get Website Tips & Offers</h2>
+          <p>Join 5,000+ business owners. No spam, ever.</p>
+        </div>
+        <form class="news-form" id="newsForm">
+          <input type="email" placeholder="Enter your email" required />
+          <button class="btn btn-primary ripple" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's Build Your <span class="gradient-text">Dream Website</span></h2>
+        <p>Fill the form or reach us directly. We reply within a few hours.</p>
+      </div>
+      <div class="contact-grid">
+        <form class="glass-card contact-form reveal" id="contactForm">
+          <div class="field"><label>Full Name</label><input type="text" required placeholder="John Doe" /></div>
+          <div class="field"><label>Email</label><input type="email" required placeholder="you@email.com" /></div>
+          <div class="field"><label>Business Type</label>
+            <select required>
+              <option value="">Select industry</option>
+              <option>Doctor / Clinic</option><option>Restaurant</option>
+              <option>Gym</option><option>Salon</option><option>Hotel</option>
+              <option>School</option><option>Real Estate</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label>Message</label><textarea rows="4" placeholder="Tell us about your project..."></textarea></div>
+          <button class="btn btn-primary ripple" type="submit">Send Message 🚀</button>
+        </form>
+
+        <div class="contact-side reveal">
+          <div class="glass-card ci"><span>📞</span><div><p class="ci-t">Call Us</p><p>+91 99999 99999</p></div></div>
+          <div class="glass-card ci"><span>✉️</span><div><p class="ci-t">Email</p><p>hello@nextwebstudio.com</p></div></div>
+          <div class="glass-card ci"><span>💬</span><div><p class="ci-t">WhatsApp</p><p>+91 99999 99999</p></div></div>
+          <div class="glass-card ci"><span>📍</span><div><p class="ci-t">Location</p><p>Serving Clients Worldwide</p></div></div>
+          <div class="glass-card map-box">
+            <iframe title="map" src="https://www.google.com/maps?q=india&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOG ========== -->
+  <section class="section" id="blog">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Blog</span>
+        <h2>Latest <span class="gradient-text">Insights</span></h2>
+      </div>
+      <div class="blog-grid" id="blogGrid"></div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand"><span class="brand-mark">N</span><span class="brand-name">NextWeb<span>Studio</span></span></a>
+        <p>Premium websites that grow your business. Built for every industry.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">📸</a><a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="LinkedIn">💼</a><a href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Company</h4><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#pricing">Pricing</a></div>
+      <div class="footer-col"><h4>Industries</h4><a href="#industries">Doctors</a><a href="#industries">Restaurants</a><a href="#industries">Gyms</a><a href="#industries">Salons</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="#" id="privacyLink">Privacy Policy</a><a href="#" id="termsLink">Terms of Service</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© <span id="year"></span> NextWeb Studio. All rights reserved.</p>
+      <p>Crafted with 💜 by a world-class design team.</p>
+    </div>
+  </footer>
+
+  <!-- ========== FLOATING ACTION BUTTONS ========== -->
+  <div class="fab-stack">
+    <a href="tel:+919999999999" class="fab fab-call" aria-label="Call">📞</a>
+    <a href="mailto:hello@nextwebstudio.com" class="fab fab-mail" aria-label="Email">✉️</a>
+    <button class="fab fab-chat" id="chatToggle" aria-label="Live chat">💬</button>
+    <a href="https://wa.me/919999999999" target="_blank" rel="noopener" class="fab fab-wa" aria-label="WhatsApp">🟢</a>
+  </div>
+
+  <!-- ========== LIVE CHAT WIDGET (UI) ========== -->
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-head"><span>💬 NextWeb Support</span><button id="chatClose">✕</button></div>
+    <div class="chat-body">
+      <div class="msg bot">Hi! 👋 Welcome to NextWeb Studio. How can we help you today?</div>
+      <div class="msg bot">Want a free demo for your business?</div>
+    </div>
+    <div class="chat-input"><input type="text" placeholder="Type a message..." /><button>➤</button></div>
+  </div>
+
+  <!-- ========== MODAL (Industry / Portfolio / Legal) ========== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="glass-card modal" id="modalBox">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button id="backTop" class="back-top" aria-label="Back to top">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
